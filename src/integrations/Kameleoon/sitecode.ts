@@ -1,1 +1,1 @@
-export const SITECODE_SRC = "https://0q96iw7djv.kameleoon.io/engine.js";
+export const SITECODE_SRC = "https://SITECODE.kameleoon.io/engine.js";
