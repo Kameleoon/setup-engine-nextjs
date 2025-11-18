@@ -15,14 +15,17 @@ This project includes a production-ready integration of **Kameleoon engine** wit
 
 ## File Structure
 
-/app
-├─ layout.tsx
-└─ page.tsx
-
-/integrations/Kameleoon
-├─ KameleoonHead.tsx
-├─ KameleoonHydrationReady.tsx
-└─ sitecode.ts
+```
+├─ app/
+│ ├─ layout.tsx # Root layout (App Router)
+│ └─ page.tsx # Main page
+│
+└─ integrations/
+└─ Kameleoon/
+├─ KameleoonHead.tsx # SSR anti-flicker + preload
+├─ KameleoonHydrationReady.tsx # Client script loader (after hydration)
+└─ sitecode.ts # Kameleoon engine URL config
+```
 
 ## Setup
 
