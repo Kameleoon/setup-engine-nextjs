@@ -1,5 +1,3 @@
-export {};
-
 declare global {
     interface Window {
         kameleoonQueue?: unknown[];
@@ -10,3 +8,5 @@ declare global {
         kameleoonDisplayPageTimeOut?: Timeout;
     }
 }
+
+export {};
