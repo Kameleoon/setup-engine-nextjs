@@ -2,10 +2,13 @@
 import { SITECODE_SRC } from "./sitecode";
 
 const ANTIFLICKER_CSS = `
-  * {
-    visibility: hidden !important;
-    background-image: none !important;
-  }
+    html::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background: #fff;
+        z-index: 2147483647;
+    }
 `;
 
 export function KameleoonHead() {
