@@ -2,14 +2,13 @@
 import { SITECODE_SRC } from "./sitecode";
 
 const ANTIFLICKER_CSS = `
-    html::before {
-        content: '';
-        position: fixed;
-        inset: 0;
-        background: #fff;
-        z-index: 2147483647;
-    }
-`;
+html::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: #fff;
+    z-index: 2147483647;
+}`;
 
 export function KameleoonHead() {
     return (
